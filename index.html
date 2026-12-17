@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Family Events · Scarica l’app</title><meta name="color-scheme" content="light dark">
+<style>
+:root{--bg1:#6d5efc;--bg2:#ff6fae;--card:#fff;--text:#1c1844;--muted:#6c6993;--line:#e3dff5}
+@media(prefers-color-scheme:dark){:root{--card:#1a1740;--text:#f3f1ff;--muted:#a5a2cc;--line:#2c2860}}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font:500 16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:linear-gradient(160deg,#17123f,var(--bg1) 55%,var(--bg2));display:flex;justify-content:center;padding:32px 16px}
+.c{width:100%;max-width:420px;text-align:center}.ic{width:96px;height:96px;border-radius:24px;box-shadow:0 14px 30px rgba(10,5,50,.45)}
+h1{margin:16px 0 2px;color:#fff;font-size:34px;letter-spacing:-.5px}.sub{margin:0 0 22px;color:rgba(255,255,255,.85);font-weight:600}
+.card{background:var(--card);border-radius:26px;padding:22px 20px;box-shadow:0 16px 40px rgba(10,5,50,.35)}
+.ver{font-weight:800;font-size:17px}.note{margin:8px 0 0;color:var(--muted);font-size:14.5px}
+.btn{display:block;margin-top:18px;padding:16px;border-radius:18px;color:#fff;font-weight:800;font-size:17px;text-decoration:none;background:linear-gradient(120deg,var(--bg1),var(--bg2));box-shadow:0 10px 24px rgba(109,94,252,.45)}
+.btn[aria-disabled=true]{opacity:.55;pointer-events:none}.meta{margin:10px 0 0;color:var(--muted);font-size:13px}
+.steps{text-align:left;margin:18px 0 0;padding:16px 18px 16px 36px;border-radius:20px;background:rgba(255,255,255,.14);color:#fff;font-size:14.5px}.steps li{margin:4px 0}
+.foot{color:rgba(255,255,255,.8);font-size:13px;margin-top:16px}
+</style></head><body><main class="c">
+<img class="ic" src="icon.png" alt="">
+<h1>Family Events</h1><p class="sub">L’app della famiglia · di Plebuz</p>
+<div class="card"><div class="ver" id="v">Cerco l’ultima versione…</div><p class="note" id="n" hidden></p>
+<a class="btn" id="dl" href="#" aria-disabled="true">Scarica l’app</a><p class="meta" id="m"></p></div>
+<ol class="steps"><li>Dal telefono Android tocca <b>Scarica</b>.</li><li>Apri il file scaricato.</li><li>Se Android lo chiede, consenti l’installazione da questa fonte e tocca <b>Installa</b>.</li></ol>
+<p class="foot">Hai già l’app? Aggiornala da ⚙️ Impostazioni › Aggiornamento automatico.</p>
+</main>
+<script>
+fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+  const $=i=>document.getElementById(i),apk=String(j.apk||"");if(!/^[\w.\-]+\.apk$/.test(apk))throw 0;
+  $("v").textContent="Versione "+j.version+(j.date?" · "+new Date(j.date+"T12:00:00").toLocaleDateString("it-IT",{day:"numeric",month:"long",year:"numeric"}):"");
+  const a=$("dl");a.href=apk;a.setAttribute("download",apk);a.removeAttribute("aria-disabled");a.textContent="Scarica Family Events "+j.version;
+  if(j.note){$("n").hidden=false;$("n").textContent="Novità: "+j.note}
+  if(j.size)$("m").textContent="File per Android · "+(j.size/1048576).toFixed(1).replace(".",",")+" MB";
+}).catch(()=>{document.getElementById("v").textContent="Non riesco a leggere version.json"});
+</script></body></html>
