@@ -1,0 +1,11 @@
+{
+  "app": "Family Events",
+  "package": "it.creaevento.app",
+  "version": "1.9.0",
+  "versionCode": 12,
+  "apk": "family-events-1.9.0.apk",
+  "sha256": "4a325abaafbd303b727f1220ebda6106aeb38a7259c75d89251f16c3f043cf79",
+  "size": 210051,
+  "date": "2026-12-17",
+  "note": "Nuova sezione “I tuoi impegni” con gli eventi di oggi e domani dal calendario Google, e notifica di riepilogo all’orario che scegli."
+}
