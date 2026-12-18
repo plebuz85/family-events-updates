@@ -1,0 +1,11 @@
+{
+  "app": "Family Events",
+  "package": "it.creaevento.app",
+  "version": "1.12.0",
+  "versionCode": 15,
+  "apk": "family-events-1.12.0.apk",
+  "sha256": "e36e6c2cce7abdba336702cf5eb9ad36549e7125f4300f1c24d145c42fad37fa",
+  "size": 222339,
+  "date": "2026-12-18",
+  "note": "Aggiornamento automatico: a ogni apertura l'app controlla se c'è una versione nuova e mostra un pop-up con il pulsante Aggiorna. In Impostazioni il pulsante ora si chiama Aggiornamento manuale."
+}
