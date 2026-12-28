@@ -1,0 +1,11 @@
+{
+  "app": "Family Events",
+  "package": "it.creaevento.app",
+  "version": "1.13.1",
+  "versionCode": 17,
+  "apk": "family-events-1.13.1.apk",
+  "sha256": "2d2c2b1cf332332de34f62d2d809e4dd7197c757e6c05d0ef85dc14e3450f788",
+  "size": 251011,
+  "date": "2026-12-28",
+  "note": "Lingue: italiano, inglese e rumeno (Impostazioni › Lingua, l'app si riavvia). Raccolta differenziata di Volta Mantovana in prima pagina, con la zona A già impostata: oggi, domani e cosa va dove."
+}
